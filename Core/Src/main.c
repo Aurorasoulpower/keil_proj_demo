@@ -136,8 +136,9 @@ int main(void)
       blink_led(current_led, current_led, delay_ms);
       current_led++; /* 等价于 current_led = current_led + 1 */
     }
+    //注释：将brink_led函数第二个参数改成current_led, 让每颗 LED 闪烁的次数等于它的编号
 
-    
+    beep(BEEP_MS);
 
     /* if / else 判断：让延时每次变快一点，到 100 后重新回到初始值 */
     if (delay_ms > 100U)
